@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  background-color: #F5F5F5;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* SUNAT Form Styles */
+.sunat-input {
+  @apply w-full px-2 py-1 border border-sunat-gray text-xs focus:outline-none focus:bg-blue-50;
+}
+
+.sunat-label {
+  @apply text-xs text-sunat-darkGray;
+}
+
+.sunat-btn-primary {
+  @apply bg-sunat-navy text-white px-4 py-2 text-xs font-medium hover:bg-sunat-blue transition-colors;
+}
+
+.sunat-btn-secondary {
+  @apply bg-gray-400 text-white px-4 py-2 text-xs font-medium hover:bg-gray-500 transition-colors;
+}
+
+.sunat-btn-close {
+  @apply bg-sunat-red text-white px-4 py-2 text-xs font-medium hover:bg-red-700 transition-colors;
+}
+
+.sunat-section {
+  @apply bg-white border border-sunat-gray p-4 mb-4;
+}
+
+.sunat-table {
+  @apply w-full border-collapse text-xs;
+}
+
+.sunat-table th {
+  @apply bg-sunat-navy text-white px-2 py-2 text-left font-medium border;
+}
+
+.sunat-table td {
+  @apply px-2 py-1 border border-sunat-gray;
+}
+
+.sunat-table tr:nth-child(even) {
+  @apply bg-sunat-lightGray;
+}
+
+.required::after {
+  content: ' *';
+  color: #C0392B;
+  font-weight: bold;
+}
